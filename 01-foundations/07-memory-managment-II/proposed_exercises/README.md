@@ -51,13 +51,3 @@ int main() {
     return 0;
 }
 ```
-
-## Questions to think about when you finish
-
-- **The key experiment:** change the friend list so it uses `shared_ptr` in both directions and run it again. Which destructors run at the end? And when calling `removeUser`?
-- What happens to the expired `weak_ptr`s left in the friend lists? When and how would you clean them up?
-- Why is it better for `Network` to be the sole owner of the users, instead of the users owning each other?
-
-## Optional extension
-
-Add `mutualFriends(a, b)`, which returns the friends two users have in common. Think about which type it should return so that it does not extend anyone's lifetime unnecessarily.
