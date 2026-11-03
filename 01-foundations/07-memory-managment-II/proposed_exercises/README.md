@@ -1,5 +1,7 @@
 # Exercise: Social Network of Friends
 
+![Mutual friendship graph](social-network.jpg)
+
 Create two classes, `User` and `Network`, that model a mini social network where friendship is **mutual** (if Ana is a friend of Luis, Luis is a friend of Ana). This creates cycles between users: your job is to make sure that removing someone leaves no memory leaks and no dangling pointers.
 
 ## Requirements

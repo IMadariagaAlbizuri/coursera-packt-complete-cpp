@@ -1,5 +1,7 @@
 # Exercise: Autonomous Robot Fleet Manager
 
+![Autonomous mobile robot fleet](robot-fleet.jpg)
+
 Create two classes, `Robot` and `Fleet`, that model a fleet of autonomous mobile robots. Each robot has a name, an ID, a state, and a list of distance measurements from nearby obstacles. Your task is to manage the fleet, generate status reports, and detect potential safety hazards while practicing the latest C++ concepts you have studied.
 
 ## Requirements
