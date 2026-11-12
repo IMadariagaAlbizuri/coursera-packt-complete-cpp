@@ -2,9 +2,9 @@
 
 C and C++ provide different types of memory areas, and all of them are taken from the process address space:
 
-1º Stack → allocated automatically for local variables.
-2º Data section → allocated for global and static data.
-3º Heap → allocated at runtime.
++ 1º Stack → allocated automatically for local variables.
++ 2º Data section → allocated for global and static data.
++ 3º Heap → allocated at runtime.
 
 The stack and the data section are managed by the runtime. The heap is the one that has to be managed by the programmer, and that is what dynamic memory means: memory allocated while the program is running.
 
